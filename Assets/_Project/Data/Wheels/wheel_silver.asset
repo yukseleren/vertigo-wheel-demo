@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec21dfba87e67cb4b8b276c6408d6446, type: 3}
+  m_Name: wheel_silver
+  m_EditorClassIdentifier: 
+  _intendedKind: 1
+  _displayTitle: SILVER SPIN
+  _titleColor: {r: 0.82, g: 0.85, b: 0.9, a: 1}
+  _baseSprite: {fileID: 21300000, guid: 61461a2b62c3a4f4fbfb378d27efedad, type: 3}
+  _indicatorSprite: {fileID: 21300000, guid: 8ecfe87ad31e3a940a7e4a14215f12a4, type: 3}
+  _slices:
+  - _reward: {fileID: 11400000, guid: 131aa4df0903fde448f1ab6094188234, type: 2}
+    _baseAmount: 1
+    _amountPerZone: 0
+    _weight: 0.8
+  - _reward: {fileID: 11400000, guid: bb8f335854c1b99489ffa8b1bad66190, type: 2}
+    _baseAmount: 300
+    _amountPerZone: 150
+    _weight: 1
+  - _reward: {fileID: 11400000, guid: e0370a7aaf9bbd847b60efeaecb7e924, type: 2}
+    _baseAmount: 40
+    _amountPerZone: 10
+    _weight: 1
+  - _reward: {fileID: 11400000, guid: 1c6e6178166d57740807889f1ca44f0b, type: 2}
+    _baseAmount: 2
+    _amountPerZone: 1
+    _weight: 1
+  - _reward: {fileID: 11400000, guid: a0f472e92b4bbbb47b55ba1e9640c340, type: 2}
+    _baseAmount: 2
+    _amountPerZone: 1
+    _weight: 1
+  - _reward: {fileID: 11400000, guid: da46f6eb4993f524a83fff29ad9ac1c0, type: 2}
+    _baseAmount: 120
+    _amountPerZone: 40
+    _weight: 1
+  - _reward: {fileID: 11400000, guid: b3209767724f7e34ca08748cab0ddff1, type: 2}
+    _baseAmount: 120
+    _amountPerZone: 40
+    _weight: 1
+  - _reward: {fileID: 11400000, guid: 70e23a6b0d2d0e34d90028e1872bfbc4, type: 2}
+    _baseAmount: 100
+    _amountPerZone: 35
+    _weight: 1

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa6551d9e2949ec468d72551a2d2975a, type: 3}
+  m_Name: game_config
+  m_EditorClassIdentifier: 
+  _safeZoneInterval: 5
+  _superZoneInterval: 30
+  _bronzeWheel: {fileID: 11400000, guid: 1b6bd32002df1be4d98852ba23f691a3, type: 2}
+  _silverWheel: {fileID: 11400000, guid: b2ccb1027deca4a4e9b64f4664bb68a1, type: 2}
+  _goldenWheel: {fileID: 11400000, guid: b45a62c835239ea46bf25f1f8d8a6681, type: 2}
+  _startingGold: 150
+  _reviveCostGold: 25
+  _goldReward: {fileID: 11400000, guid: e0370a7aaf9bbd847b60efeaecb7e924, type: 2}
+  _spinDuration: 4
+  _spinFullRotations: 5
+  _sliceJitterDegrees: 12
