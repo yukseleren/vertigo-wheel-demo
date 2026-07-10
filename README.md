@@ -4,6 +4,14 @@ A Critical Strike-style "wheel of fortune" gamble loop built with Unity 2021.3 L
 Spin the revolver-cylinder wheel each zone; every reward is at risk until you cash
 out at a safe zone. Hitting the bomb loses the run — or revive with gold.
 
+## Screenshots
+
+| 20:9 | 16:9 | 4:3 |
+|:---:|:---:|:---:|
+| ![20:9](docs/screenshot_20-9.png) | ![16:9](docs/screenshot_16-9.png) | ![4:3](docs/screenshot_4-3.png) |
+
+🎬 **Gameplay video:** [_link in the release notes_](https://youtube.com/shorts/Sl1SOprQkLk?si=QK2ih8JFQ_g9d8cz)
+
 ## Game rules
 
 - Every zone presents an 8-slice wheel; one spin per zone.
